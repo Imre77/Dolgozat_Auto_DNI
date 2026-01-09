@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\DNI_AutoDoga\DNI_AutoDoga\bin\Debug\DNI_AutoDoga.exe.config
+C:\Users\tanulo\source\repos\DNI_AutoDoga\DNI_AutoDoga\bin\Debug\DNI_AutoDoga.exe
+C:\Users\tanulo\source\repos\DNI_AutoDoga\DNI_AutoDoga\bin\Debug\DNI_AutoDoga.pdb
+C:\Users\tanulo\source\repos\DNI_AutoDoga\DNI_AutoDoga\obj\Debug\DNI_AutoDoga.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\DNI_AutoDoga\DNI_AutoDoga\obj\Debug\DNI_AutoDoga.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\DNI_AutoDoga\DNI_AutoDoga\obj\Debug\DNI_AutoDoga.exe
+C:\Users\tanulo\source\repos\DNI_AutoDoga\DNI_AutoDoga\obj\Debug\DNI_AutoDoga.pdb
